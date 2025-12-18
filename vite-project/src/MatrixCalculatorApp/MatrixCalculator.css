@@ -1,0 +1,14 @@
+
+body {
+font-family: Arial, sans-serif;
+background-color: rgb(222, 222, 247);
+}
+input {
+padding: 6px;
+background-color: rgb(244, 193, 193);
+}
+button {
+padding: 6px 12px;
+margin-top: 10px;
+background-color: rgb(161, 247, 161);
+}
